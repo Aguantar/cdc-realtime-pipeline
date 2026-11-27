@@ -1,3 +1,5 @@
+> **이 저장소는 2026-09-21 이후 갱신되지 않습니다.** 같은 프로젝트의 운영 기록(2026-02 ~ 11-23, 284일)과 사고 보고서는 [crypto-cdc-pipeline](https://github.com/Aguantar/crypto-cdc-pipeline) 에, 2026-11-23 부터의 재구축은 [market-pipeline-v2](https://github.com/Aguantar/market-pipeline-v2) 에 있습니다. 보존용으로 archive 했습니다.
+
 # On-Premise Real-time CDC Pipeline
 
 > **물리 서버 기반 암호화폐 실시간 변경 데이터 캡처 및 이상 탐지 플랫폼**
